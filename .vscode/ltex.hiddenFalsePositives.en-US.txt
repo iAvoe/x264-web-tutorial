@@ -7,3 +7,6 @@
 {"rule":"NUMBERS_IN_WORDS","sentence":"^\\Q--vf hqdn3d\\E$"}
 {"rule":"NUMBERS_IN_WORDS","sentence":"^\\Q&lt;crop:[←],[↑],[→],[↓]/pad: [←],[↑],[→],[↓]/resize:[宽，高]，[变宽比]，[装盒]，[色度采样]，[缩放算法/select_every:步，帧，帧…]/hqdn3d:[空域 Y 降噪强度]，[空域 C 降噪强度]，[降噪时域 Y 强度]，[时域 C 降噪强度]/yadif[模式],[顺序]&gt;裁剪，加边，缩放/更改分辨率，删除/保留视频帧，降噪，色彩空间转换滤镜。例：\\E$"}
 {"rule":"DOUBLE_PUNCTUATION","sentence":"^\\Qresize:1280,720,,i444,spline\\E$"}
+{"rule":"DOUBLE_PUNCTUATION","sentence":"^\\Qresize:1060,1080,,width,i420,lanczos\\E$"}
+{"rule":"NUMBERS_IN_WORDS","sentence":"^\\Qhqdn3d:0,0,3,5\\E$"}
+{"rule":"NUMBERS_IN_WORDS","sentence":"^\\Qhqdn3d 是一种简单快速的时域 + 空域降噪滤镜。仅指定\\E$"}
